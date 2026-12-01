@@ -1,4 +1,4 @@
-![BRAN Banner](https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/f2cb99aa-7e97-4e88-9a6c-eb55d56cd888.png)
+![BRAN Banner](https://raw.githubusercontent.com/BRAN-Org/.github/c884d5b6b6966cdc73037828088740f95ee1dcff/assets/bran-network-banner.svg)
 
 <p align="center">
  <a href="README.en.md"><img src="https://img.shields.io/badge/Read%20in-English-blue.svg?style=for-the-badge" alt="Read in English"></a>
