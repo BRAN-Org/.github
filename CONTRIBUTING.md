@@ -14,7 +14,7 @@ Encontrou título cortado, autor ausente, DOI incorreto ou erro de registro?
 
 ---
 
-## 2. Contribuir com Código (`bran-api`, `bibliolatam`, `schemas`)
+## 2. Contribuir com Código (`bibliolatam`, `schemas`)
 
 1. Faça um *fork* do repositório e crie uma branch (`feature/nome` ou `fix/descricao`).
 2. Adicione ou atualize os testes automatizados.
