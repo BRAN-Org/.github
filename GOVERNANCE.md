@@ -1,16 +1,34 @@
-# Governança da BRAN Org
+# Governança e Princípios da BRAN Org
 
-<p align="center">
-  <a href="GOVERNANCE.en.md"><img src="https://img.shields.io/badge/Read%20in-English-blue.svg?style=for-the-badge" alt="Read in English"></a>
-</p>
+A **BRAN Org** (**Brazilian Research Archive Network**) é um coletivo independente voltado à ciência aberta, preservação bibliométrica e desenvolvimento de infraestrutura de dados e softwares livres para pesquisa.
 
-A **BRAN Org** (**Brazilian Research Archive Network**) é uma iniciativa aberta dedicada ao desenvolvimento de ferramentas, software livre, bibliotecas e infraestrutura técnica para a comunidade científica e tecnológica brasileira.
+---
 
-## Modelo de Gestão e Papéis
+## 1. Licenciamento e Acesso Aberto
 
-1. **Software Livre e Dados Abertos**: Desenvolvemos código aberto sob a licença GPLv3 e mantemos dados sob licenças transparentes (CC BY-NC-SA 4.0).
-2. **Mantenedores, Desenvolvedores e Auditores**: Repositórios e ferramentas possuem mantenedores principais responsáveis pela arquitetura e releases, com desenvolvimento colaborativo e auditorias técnicas rigorosas antes de qualquer promoção a produção.
-3. **Agentes Automatizados e Bots Oficiais**: A organização adota o bot **CRONA (`@crona-bot`)** como guardião automatizado de dados e governança temporal (auditoria de DOIs, conformidade de esquemas, guarda de PRs de dados e atualização diária de calendário) e o bot **BRAN (`@bran-bot`)** para governança de código e testes. Ações de bots são vinculadas a identidades oficiais de software auditáveis. O manual de operação e conduta da CRONA está documentado em [CRONA.md](CRONA.md).
-4. **Decisões Técnicas e RFCs**: Novas ferramentas, bibliotecas, mudanças de schema e arquitetura são propostas e debatidas abertamente via Issues e Pull Requests.
-5. **Compromisso Público**: Todas as ferramentas, bibliotecas e dados gerados pela BRAN Org permanecerão acessíveis, gratuitos e de código aberto.
-6. **Governança Interna**: Diretrizes operacionais e regras para membros estão consolidadas no [Guia de Contribuição (CONTRIBUTING.md)](CONTRIBUTING.md) e no [Manual da CRONA (CRONA.md)](CRONA.md).
+- **Código e Softwares:** Distribuídos sob licença livre **GNU GPLv3** (ou compatível declarada no repositório).
+- **Bases de Dados e Acervos:** Disponibilizados sob **CC BY-NC-SA 4.0** (uso acadêmico e científico aberto, com atribuição).
+- **Compromisso Público:** Os acervos e ferramentas da organização permanecem gratuitos, auditáveis e abertos.
+
+---
+
+## 2. Princípios Culturais e Compromissos dos Membros
+
+A BRAN Org existe para conectar pesquisadores, bibliotecários e desenvolvedores comprometidos com a **ciência aberta** e o **manejo ético de dados** — tanto nos projetos da organização quanto em suas pesquisas pessoais:
+
+1. **Abertura de Dados nas Pesquisas Pessoais:**
+   Todo membro compromete-se a disponibilizar publicamente os dados e bancos de dados estruturados de suas próprias pesquisas acadêmicas em formatos abertos (`JSON`, `CSV`, `SQLite` ou equivalentes), promovendo transparência e reuso científico.
+2. **Postura Ética no Manejo e Coleta de Dados:**
+   É incompatível com os princípios da organização a criação, publicação ou distribuição — mesmo em projetos pessoais — de scripts de *scraping* ou *parsing* antiéticos, contorno de *paywalls*/CAPTCHAs, violação deliberada de bloqueios ou exposição de dados pessoais sensíveis. Ferramentas mantidas pelo grupo operam exclusivamente sobre fontes públicas oficiais, APIs abertas ou arquivos exportados legitimamente.
+3. **Reprodutibilidade via Zenodo (Quando Possível):**
+   Incentiva-se que membros e mantenedores preservem versões citáveis de suas pesquisas e bases no **Zenodo** (com `CITATION.cff` e `.zenodo.json`) sempre que técnica e legalmente possível.
+4. **Inviolabilidade da Fonte Primária:**
+   Em qualquer base de dados mantida ou publicada pelos membros, é proibido inventar, interpolar ou deduzir metadados ausentes na fonte original. Campos inexistentes na origem permanecem estritamente `null` ou `N/A`.
+
+---
+
+## 3. Papéis e Decisões
+
+- **Mantenedores de Projeto:** Conduzem a arquitetura, validação de schemas, curadoria e releases dos repositórios sob sua responsabilidade.
+- **Colaboradores:** Contribuem com código, testes, apontamento de inconsistências e melhorias de documentação via Issues e Pull Requests.
+- **Automações Auditáveis:** Processos de validação estrutural e cálculo do Índice de Confiabilidade (`0–100`) são executados de forma transparente via GitHub Actions.

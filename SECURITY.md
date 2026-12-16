@@ -1,10 +1,5 @@
 # Política de Segurança e Governança de Dados — BRAN Org
 
-<p align="center">
-  <a href="SECURITY.en.md"><img src="https://img.shields.io/badge/Read%20in-English-blue.svg?style=for-the-badge" alt="Read in English"></a>
-</p>
-
-
 A **BRAN Org** adota práticas rigorosas de segurança da informação, integridade de software e proteção de dados, alinhadas a padrões técnicos abertos e à legislação vigente.
 
 ---
