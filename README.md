@@ -1,9 +1,5 @@
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg">
-    <img alt="BRAN — Brazilian Research Archive Network" src="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg" width="275">
-  </picture>
+  <img alt="BRAN — Brazilian Research Archive Network" src="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-transparent.svg" width="280">
 </p>
 
 *Infraestrutura aberta para coletar, padronizar e publicar dados científicos brasileiros*
