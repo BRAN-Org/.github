@@ -7,34 +7,32 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-GPLv3%20%7C%20CC%20BY--NC--SA%204.0-lightgrey" alt="Licença"></a>
 </p>
 
-Coletivo independente de infraestrutura científica dedicado a resgatar, estruturar e preservar dados bibliométricos da produção acadêmica brasileira com transparência metodológica, schemas auditáveis e softwares livres.
+Organização voltada à coleta, padronização e preservação de bases bibliométricas da produção científica brasileira. Mantemos acervos abertos em `JSON`, `CSV` e `SQLite`, além de pacotes e APIs para pesquisa em Ciência da Informação e Cientometria.
 
 ---
 
 ## Bases de Dados Abertas (`*-open-database`)
 
-Acervos públicos em formatos abertos (`JSON`, `CSV`, `SQLite`), validados contra [`BRAN-Org/schemas`](https://github.com/BRAN-Org/schemas) e acompanhados de mapa de cobertura temporal.
-
-| Base | Acervo / Evento | Cobertura | Registros | Confiabilidade | Zenodo |
+| Base | Acervo / Evento | Cobertura | Registros | Maturidade | Zenodo |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | [enancib-open-database](https://github.com/BRAN-Org/enancib-open-database) | ENANCIB (`1994–2026`) | `25/25 edições` | **6.998** | 🟢 `100/100` | [DOI](https://doi.org/10.5281/zenodo.23593583) |
 | [datagramazero-open-database](https://github.com/BRAN-Org/datagramazero-open-database) | DataGramaZero (`1999–2015`) | `17/17 anos` | **487** | 🟢 `100/100` | [DOI](https://doi.org/10.5281/zenodo.23593504) |
-| [ebbc-open-database](https://github.com/BRAN-Org/ebbc-open-database) | EBBC (`2008–2026`) | `8/10 edições` | **808** | 🟡 `84/100` | [DOI](https://doi.org/10.5281/zenodo.23653261) |
-| [abec-open-database](https://github.com/BRAN-Org/abec-open-database) | ABEC Meeting (`2013–2025`) | `13/13 anos` | **259** | 🟠 `69/100` | [DOI](https://doi.org/10.5281/zenodo.23595236) |
-| [cbbd-open-database](https://github.com/BRAN-Org/cbbd-open-database) | CBBD (`1954–2026`) | `17/31 edições` | **3.385** | 🔴 `39/100` | — |
+| [ebbc-open-database](https://github.com/BRAN-Org/ebbc-open-database) | EBBC (`2008–2026`) | `8/10 edições` | **808** | 🟡 `85/100` | [DOI](https://doi.org/10.5281/zenodo.23653261) |
+| [abec-open-database](https://github.com/BRAN-Org/abec-open-database) | ABEC Meeting (`2013–2025`) | `13/13 anos` | **259** | 🟠 `68/100` | [DOI](https://doi.org/10.5281/zenodo.23595236) |
+| [cbbd-open-database](https://github.com/BRAN-Org/cbbd-open-database) | CBBD (`1954–2026`) | `17/31 edições` | **3.385** | 🟠 `68/100` | — |
 
 <details>
-<summary><b>Como funciona o Índice de Confiabilidade BRAN (0–100)</b></summary>
+<summary><b>Como funciona o Índice de Maturidade (0–100)</b></summary>
 <br>
 
-Cada base recebe uma pontuação automática (`0–100`) calculada pelo motor da CRONA com base em 5 dimensões auditáveis (schema JSON, cobertura histórica de edições, rastreabilidade por ID/DOI, completude de metadados na origem e preservação criptográfica/Zenodo):
+A nota (`0–100`) mede o quanto cada base está pronta para uso em pesquisa bibliométrica a partir de cinco verificações automáticas: schema JSON e unicidade de IDs (`25 pts`), paridade entre `.json`, `.csv` e `.sqlite` + SHA-256 (`10 pts`), acesso ao PDF ou página original (`20 pts`), preenchimento de título, autoria e ano (`15 pts`) e cobertura das edições históricas (`30 pts`):
 
-- 🟢 **85 – 100 (Verde — Auditado e Completo):** Acervo completo, schema validado, rastreabilidade íntegra e preservação verificada.
-- 🟡 **70 – 84 (Amarelo — Fiel à Fonte / Cobertura Parcial):** Dados íntegros, mas o acervo possui lacunas históricas documentadas na fonte original (ex.: edições pré-OJS ausentes no EBBC).
-- 🟠 **40 – 69 (Laranja — Em Averiguação):** Base em processo ativo de saneamento, conferência de autoria ou revisão de metadados.
-- 🔴 **0 – 39 (Vermelho — Acervo Fragmentado / Crítico):** Grande proporção de edições históricas não digitalizadas (ex.: lacuna 1983–2011 do CBBD) ou base ainda não auditada.
+- 🟢 **90 – 100 (Completo e Auditado):** Cobertura integral (`>= 95%`), formatos sincronizados e links preservados.
+- 🟡 **70 – 89 (Validado / Cobertura Parcial):** Dados auditados, mas faltam edições antigas na fonte original (ex.: 1º e 2º EBBC).
+- 🟠 **50 – 69 (Em Curadoria / Acervo Fragmentado):** Base em revisão de metadados (ex.: ABEC) ou com mais de 40% das edições ausentes em meio digital (ex.: lacuna 1983–2011 do CBBD).
+- 🔴 **0 – 49 (Bruto / Erro Estrutural):** Base recém-extraída, com falha de schema, IDs duplicados ou dessincronia entre formatos.
 
-> **Regra de Origem:** A BRAN preserva fidelidade estrita à fonte primária e nunca inventa dados ausentes.
+> Dados ausentes na fonte original permanecem `null` ou `N/A` — nenhum campo é inventado ou inferido.
 
 </details>
 
@@ -44,15 +42,15 @@ Cada base recebe uma pontuação automática (`0–100`) calculada pelo motor da
 
 | Repositório | Tipo | Descrição |
 | :--- | :---: | :--- |
-| [bran-api](https://github.com/BRAN-Org/bran-api) | `Web / API REST` | Portal oficial e API REST federada para consulta e exportação dos acervos. |
+| [bran-api](https://github.com/BRAN-Org/bran-api) | `Web / API REST` | Portal de busca e API REST para consulta e exportação dos acervos. |
 | [bibliolatam](https://github.com/BRAN-Org/bibliolatam) | `Pacote R / Shiny` | Coletores e normalizadores de bases latino-americanas (SciELO, BDTD, Oasisbr, Redalyc) para `bibliometrix`. |
-| [schemas](https://github.com/BRAN-Org/schemas) | `JSON Schema` | Contratos canônicos (`article.v1`, `event.v1`, `provenance.v1`) e fórmula de confiabilidade. |
+| [schemas](https://github.com/BRAN-Org/schemas) | `JSON Schema` | Esquemas (`article.v1`, `event.v1`, `provenance.v1`) e especificação do Índice de Maturidade. |
 
 ---
 
 ## Governança & Participação
 
-- **[Governança e Princípios Éticos](https://github.com/BRAN-Org/.github/blob/main/GOVERNANCE.md)** — Diretrizes sobre ciência aberta, pesquisas pessoais, ética de dados e Zenodo.
-- **[Guia de Contribuição](https://github.com/BRAN-Org/.github/blob/main/CONTRIBUTING.md)** — Como reportar inconsistências em dados ou contribuir com código.
-- **[Código de Conduta](https://github.com/BRAN-Org/.github/blob/main/CODE_OF_CONDUCT.md)** & **[Segurança e LGPD](https://github.com/BRAN-Org/.github/blob/main/SECURITY.md)**.
-- **Contato:** `gabrielngama@gmail.com` · [Submeter dataset ou acervo](https://forms.gle/jNBuP1mjyUXc6v1fA)
+- **[Governança e Princípios](https://github.com/BRAN-Org/.github/blob/main/GOVERNANCE.md)** — Licenças, diretrizes para pesquisas pessoais, ética de dados e Zenodo.
+- **[Como Contribuir](https://github.com/BRAN-Org/.github/blob/main/CONTRIBUTING.md)** — Reporte de erros em dados e envio de código.
+- **[Código de Conduta](https://github.com/BRAN-Org/.github/blob/main/CODE_OF_CONDUCT.md)** · **[Segurança e LGPD](https://github.com/BRAN-Org/.github/blob/main/SECURITY.md)**
+- **Contato:** `gabrielngama@gmail.com` · [Sugerir acervo](https://forms.gle/jNBuP1mjyUXc6v1fA)
