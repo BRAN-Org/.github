@@ -4,7 +4,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Bases%20Abertas-5-2ea44f" alt="Bases Abertas">
-  <img src="https://img.shields.io/badge/Artigos%20Catalogados-11.937-blue" alt="Artigos Catalogados">
+  <img src="https://img.shields.io/badge/Artigos%20Catalogados-12.534-blue" alt="Artigos Catalogados">
   <a href="https://www.budapestopenaccessinitiative.org/"><img src="https://img.shields.io/badge/BOAI-Ci%C3%AAncia%20Aberta-orange" alt="BOAI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-GPLv3%20%7C%20CC%20BY--NC--SA%204.0-lightgrey" alt="Licença"></a>
 </p>
@@ -21,7 +21,7 @@ A BRAN é voltada para pesquisadores, bibliotecários, cientistas da informaçã
 
 | Base | Acervo / Evento | Cobertura | Registros | Maturidade | Zenodo |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [enancib-open-database](https://github.com/BRAN-Org/enancib-open-database) | ENANCIB (`1994–2026`) | `25/25 edições` | **6.998** | 🟢 `100/100` | [DOI](https://doi.org/10.5281/zenodo.23593583) |
+| [enancib-open-database](https://github.com/BRAN-Org/enancib-open-database) | ENANCIB (`1994–2026`) | `26/26 edições` | **7.595** | 🟢 `100/100` | [DOI](https://doi.org/10.5281/zenodo.23593583) |
 | [datagramazero-open-database](https://github.com/BRAN-Org/datagramazero-open-database) | DataGramaZero (`1999–2015`) | `17/17 anos` | **487** | 🟢 `100/100` | [DOI](https://doi.org/10.5281/zenodo.23593504) |
 | [ebbc-open-database](https://github.com/BRAN-Org/ebbc-open-database) | EBBC (`2008–2026`) | `8/10 edições` | **808** | 🟡 `85/100` | [DOI](https://doi.org/10.5281/zenodo.23653261) |
 | [abec-open-database](https://github.com/BRAN-Org/abec-open-database) | ABEC Meeting (`2013–2025`) | `13/13 anos` | **259** | 🟠 `68/100` | [DOI](https://doi.org/10.5281/zenodo.23595236) |
