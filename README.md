@@ -1,6 +1,14 @@
-# BRAN — Brazilian Research Archive Network
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg">
+    <img alt="BRAN — Brazilian Research Archive Network" src="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg" width="340">
+  </picture>
+</p>
 
-Repositório institucional público da **BRAN Org**.
+*Infraestrutura aberta para coletar, padronizar e publicar dados científicos brasileiros*
+
+Repositório institucional público da **BRAN Org**. Aqui ficam a vitrine da organização, as diretrizes de governança e os documentos para quem participa ou utiliza nossos acervos abertos.
 
 - **Vitrine da Organização:** [profile/README.md](profile/README.md)
 - **Governança e Princípios dos Membros:** [GOVERNANCE.md](GOVERNANCE.md)

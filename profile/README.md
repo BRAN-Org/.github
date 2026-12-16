@@ -1,4 +1,10 @@
-# BRAN — Brazilian Research Archive Network
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg">
+    <img alt="BRAN — Brazilian Research Archive Network" src="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg" width="340">
+  </picture>
+</p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Bases%20Abertas-5-2ea44f" alt="Bases Abertas">
@@ -7,7 +13,11 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-GPLv3%20%7C%20CC%20BY--NC--SA%204.0-lightgrey" alt="Licença"></a>
 </p>
 
-Organização voltada à coleta, padronização e preservação de bases bibliométricas da produção científica brasileira. Mantemos acervos abertos em `JSON`, `CSV` e `SQLite`, além de pacotes e APIs para pesquisa em Ciência da Informação e Cientometria.
+*Infraestrutura aberta para coletar, padronizar e publicar dados científicos brasileiros*
+
+A **BRAN** (*Brazilian Research Archive Network*) reúne, audita e publica bases bibliográficas de eventos e periódicos científicos do Brasil. Ela transforma anais e acervos dispersos em pacotes padronizados (`JSON`, `CSV` e `SQLite`), acompanhados de portal de busca, API aberta e ferramentas de análise.
+
+A BRAN é voltada para pesquisadores, bibliotecários, cientistas da informação, grupos de cientometria, editores acadêmicos e qualquer pessoa que precise consultar ou compartilhar dados bibliográficos abertos.
 
 ---
 
