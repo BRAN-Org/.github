@@ -2,7 +2,7 @@
   <img alt="BRAN — Brazilian Research Archive Network" src="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-transparent.svg" width="280">
 </p>
 
-*Infraestrutura aberta para coletar, padronizar e publicar dados científicos brasileiros*
+*Bases abertas e ferramentas para pesquisar a produção científica brasileira*
 
 Repositório institucional público da **BRAN Org**. Aqui ficam a vitrine da organização, as diretrizes de governança e os documentos para quem participa ou utiliza nossos acervos abertos.
 

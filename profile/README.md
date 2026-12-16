@@ -9,9 +9,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-GPLv3%20%7C%20CC%20BY--NC--SA%204.0-lightgrey" alt="Licença"></a>
 </p>
 
-*Infraestrutura aberta para coletar, padronizar e publicar dados científicos brasileiros*
+*Bases abertas e ferramentas para pesquisar a produção científica brasileira*
 
-A **BRAN** (*Brazilian Research Archive Network*) reúne, audita e publica bases bibliográficas de eventos e periódicos científicos do Brasil. Ela transforma anais e acervos dispersos em pacotes padronizados (`JSON`, `CSV` e `SQLite`), acompanhados de portal de busca, API aberta e ferramentas de análise.
+A **BRAN** (*Brazilian Research Archive Network*) reúne, audita e publica bases bibliográficas de eventos e periódicos científicos do Brasil. Transformamos anais e acervos dispersos em dados prontos para uso em `JSON`, `CSV` e `SQLite`, junto com schemas abertos e ferramentas de análise.
 
 A BRAN é voltada para pesquisadores, bibliotecários, cientistas da informação, grupos de cientometria, editores acadêmicos e qualquer pessoa que precise consultar ou compartilhar dados bibliográficos abertos.
 
@@ -48,7 +48,6 @@ A nota (`0–100`) mede o quanto cada base está pronta para uso em pesquisa bib
 
 | Repositório | Tipo | Descrição |
 | :--- | :---: | :--- |
-| [bran-api](https://github.com/BRAN-Org/bran-api) | `Web / API REST` | Portal de busca e API REST para consulta e exportação dos acervos. |
 | [bibliolatam](https://github.com/BRAN-Org/bibliolatam) | `Pacote R / Shiny` | Coletores e normalizadores de bases latino-americanas (SciELO, BDTD, Oasisbr, Redalyc) para `bibliometrix`. |
 | [schemas](https://github.com/BRAN-Org/schemas) | `JSON Schema` | Esquemas (`article.v1`, `event.v1`, `provenance.v1`) e especificação do Índice de Maturidade. |
 
