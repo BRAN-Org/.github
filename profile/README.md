@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg">
-    <img alt="BRAN — Brazilian Research Archive Network" src="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg" width="340">
+    <img alt="BRAN — Brazilian Research Archive Network" src="https://raw.githubusercontent.com/BRAN-Org/.github/main/assets/bran-banner-light.svg" width="275">
   </picture>
 </p>
 
