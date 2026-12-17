@@ -19,24 +19,24 @@ A BRAN é voltada para pesquisadores, bibliotecários, cientistas da informaçã
 
 ## Bases de Dados Abertas (`*-open-database`)
 
-| Base | Acervo / Evento | Cobertura | Registros | Maturidade | Zenodo |
+| Base | Acervo / Evento | Cobertura | Registros | Status | Zenodo |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [enancib-open-database](https://github.com/BRAN-Org/enancib-open-database) | ENANCIB (`1994–2026`) | `26/26 edições` | **7.595** | 🟢 `100/100` | [DOI](https://doi.org/10.5281/zenodo.23593583) |
-| [datagramazero-open-database](https://github.com/BRAN-Org/datagramazero-open-database) | DataGramaZero (`1999–2015`) | `17/17 anos` | **487** | 🟢 `100/100` | [DOI](https://doi.org/10.5281/zenodo.23593504) |
-| [ebbc-open-database](https://github.com/BRAN-Org/ebbc-open-database) | EBBC (`2008–2026`) | `8/10 edições` | **809** | 🟡 `85/100` | [DOI](https://doi.org/10.5281/zenodo.23653261) |
-| [abec-open-database](https://github.com/BRAN-Org/abec-open-database) | ABEC Meeting (`2013–2025`) | `13/13 anos` | **259** | 🟠 `68/100` | [DOI](https://doi.org/10.5281/zenodo.23595236) |
-| [cbbd-open-database](https://github.com/BRAN-Org/cbbd-open-database) | CBBD (`1954–2026`) | `17/31 edições` | **3.385** | 🟠 `68/100` | — |
+| [enancib-open-database](https://github.com/BRAN-Org/enancib-open-database) | ENANCIB (`1994–2026`) | `26/26 edições` | **7.595** | 🟢 Completo | [DOI](https://doi.org/10.5281/zenodo.23593583) |
+| [datagramazero-open-database](https://github.com/BRAN-Org/datagramazero-open-database) | DataGramaZero (`1999–2015`) | `17/17 anos` | **487** | 🟢 Completo | [DOI](https://doi.org/10.5281/zenodo.23593504) |
+| [ebbc-open-database](https://github.com/BRAN-Org/ebbc-open-database) | EBBC (`2008–2026`) | `8/9 edições` | **809** | 🟡 Parcial | [DOI](https://doi.org/10.5281/zenodo.23653261) |
+| [abec-open-database](https://github.com/BRAN-Org/abec-open-database) | ABEC Meeting (`2013–2025`) | `13/13 anos` | **259** | 🟠 Em curadoria | [DOI](https://doi.org/10.5281/zenodo.23595236) |
+| [cbbd-open-database](https://github.com/BRAN-Org/cbbd-open-database) | CBBD (`1954–2026`) | `17/31 edições` | **3.385** | 🟡 Parcial | — |
 
 <details>
-<summary><b>Como funciona o Índice de Maturidade (0–100)</b></summary>
+<summary><b>Como funciona o Status e Diagnóstico de Completude</b></summary>
 <br>
 
-A nota (`0–100`) mede o quanto cada base está pronta para uso em pesquisa bibliométrica a partir de cinco verificações automáticas: schema JSON e unicidade de IDs (`25 pts`), paridade entre `.json`, `.csv` e `.sqlite` + SHA-256 (`10 pts`), acesso ao PDF ou página original (`20 pts`), preenchimento de título, autoria e ano (`15 pts`) e cobertura das edições históricas (`30 pts`):
+Em vez de uma nota única arbitrária, cada base expõe quatro indicadores objetivos verificados automaticamente em CI (schema JSON, 0 IDs duplicados, paridade `.json`/`.csv`/`.sqlite` e hash SHA-256), além da completude real por campo (`% autores`, `% resumos`, `% keywords`, `% PDF`) e da cobertura histórica de edições:
 
-- 🟢 **90 – 100 (Completo e Auditado):** Cobertura integral (`>= 95%`), formatos sincronizados e links preservados.
-- 🟡 **70 – 89 (Validado / Cobertura Parcial):** Dados auditados, mas faltam edições antigas na fonte original (ex.: 1º e 2º EBBC).
-- 🟠 **50 – 69 (Em Curadoria / Acervo Fragmentado):** Base em revisão de metadados (ex.: ABEC) ou com mais de 40% das edições ausentes em meio digital (ex.: lacuna 1983–2011 do CBBD).
-- 🔴 **0 – 49 (Bruto / Erro Estrutural):** Base recém-extraída, com falha de schema, IDs duplicados ou dessincronia entre formatos.
+- 🟢 **Completo:** Integridade técnica validada e série histórica integral catalogada.
+- 🟡 **Parcial:** Integridade técnica validada, mas há edições ausentes na fonte digital (ex.: 2º EBBC de 2010; edições impressas/CD-ROM de 1967 e 1983–2011 do CBBD).
+- 🟠 **Em curadoria:** Integridade técnica validada, com revisão ativa de metadados pendentes documentada no repositório (ex.: registros sem autor na ABEC).
+- 🔴 **Erro estrutural / Bruto:** Falha de schema, IDs duplicados, erro UTF-8 ou dessincronia entre formatos.
 
 > Dados ausentes na fonte original permanecem `null` ou `N/A` — nenhum campo é inventado ou inferido.
 
@@ -49,7 +49,7 @@ A nota (`0–100`) mede o quanto cada base está pronta para uso em pesquisa bib
 | Repositório | Tipo | Descrição |
 | :--- | :---: | :--- |
 | [bibliolatam](https://github.com/BRAN-Org/bibliolatam) | `Pacote R / Shiny` | Coletores e normalizadores de bases latino-americanas (SciELO, BDTD, Oasisbr, Redalyc) para `bibliometrix`. |
-| [schemas](https://github.com/BRAN-Org/schemas) | `JSON Schema` | Esquemas (`article.v1`, `event.v1`, `provenance.v1`) e especificação do Índice de Maturidade. |
+| [schemas](https://github.com/BRAN-Org/schemas) | `JSON Schema` | Esquemas (`article.v1`, `event.v1`, `provenance.v1`) para validação de acervos e proveniência. |
 
 ---
 
